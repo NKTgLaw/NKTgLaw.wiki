@@ -1,6 +1,6 @@
 # 🌌 NKTgLaw — NKTgUniversa API 
 
-- **The NKTgUniversa API**is formally established as the Universal Dynamics Ecosystem — covering multiple fields, cross-platform, and cross-disciplinary, aimed at modeling variable inertia, dynamic mass interactions, and systemic motion across various domains, applied in the following areas:
+- **The NKTgUniversa API** is formally established as the Universal Dynamics Ecosystem — covering multiple fields, cross-platform, and cross-disciplinary, aimed at modeling variable inertia, dynamic mass interactions, and systemic motion across various domains, applied in the following areas:
 
 Planetary dynamics
 
@@ -49,7 +49,8 @@ To ensure long-term accessibility, validation, and global interoperability, the 
 - [Bitbucket](https://bitbucket.org/nktglaw/nktglaw/src/main/)  
 - [SourceHut](https://git.sr.ht/~nktglaw/NKTgLaw)
 
-Its verification adheres to open-source reproducibility standards, with transparent, cross-platform implementations, implemented in 150 different codebases and the 14 most widely spoken languages worldwide, and is empirically validated against NASA’s public datasets, producing fully consistent results.
+- **Dual-license model:** GPL-3.0 (open source) / Commercial license (enterprise-grade).
 
-👉 The verification of NKTg Law adheres to open-source reproducibility standards, featuring transparent, multilingual, and cross-platform implementations—accessible anytime, anywhere. It isempirically validated using NASA’s public datasets, producing fully consistent results. Implemented in 150 programming languages, across 8 Git platforms, Offline Mode and Online Mode.
+- The verification of NKTg Law adheres to open-source reproducibility standards, featuring transparent, multilingual, and cross-platform implementations—accessible anytime, anywhere. It is**empirically validated using NASA’s public datasets**, producing fully consistent results. Implemented in **150 programming languages**, across **8 Git platforms**, **Offline Mode and Online Mode**.
 
+- This distributed presence establishes **NKTgUniversa API** as an **independent, verifiable, and community-accessible Universal Dynamics Ecosystem**, aligned with the principles of **open science, cross-domain collaboration, and global reproducibility**
