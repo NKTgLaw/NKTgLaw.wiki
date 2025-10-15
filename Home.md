@@ -26,4 +26,4 @@ NKTgLaw is designed to serve as a NKTgUniversa  API — This distributed presenc
 
 This wiki provides theoretical insight and practical guidance for implementing the API in research, engineering, and software systems.
 
-**📦 Repository:** [NKTgLaw on GitHub](https://github.com/NKTgLaw/NKTgLaw)
+**📦 Repository:** NKTgLaw/NKTgLaw
